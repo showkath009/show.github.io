@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Showkath K | 3D Portfolio — MCA Student &amp; Entry-Level IT Candidate</title>
+<meta name="description" content="3D portfolio of Showkath K, an MCA student with Python, HTML, CSS and MySQL skills seeking an entry-level IT role in Tamil Nadu.">
+<meta name="theme-color" content="#060816">
+<meta property="og:title" content="Showkath K | 3D Portfolio">
+<meta property="og:description" content="MCA student with Python, HTML, CSS and MySQL skills seeking an entry-level IT role.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238c9bff'/%3E%3Cstop offset='1' stop-color='%235eead4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial,Helvetica,sans-serif' font-size='28' font-weight='800' text-anchor='middle' fill='%23060917'%3ESK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Source+Sans+3:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Preloader (CSS-driven, always clears itself) -->
+<div class="preloader" aria-hidden="true">
+  <div class="loader-cube"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <p>Loading portfolio</p>
+</div>
+
+<!-- Layered background: CSS orbs + Three.js canvas + grid + cursor glow -->
+<div class="bg-fallback" aria-hidden="true"><span class="orb orb-1"></span><span class="orb orb-2"></span><span class="orb orb-3"></span></div>
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="cursor-glow" aria-hidden="true"></div>
+
+<!-- Navigation -->
+<header class="site-header" id="site-header">
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#home" aria-label="Showkath K — home">
+      <span class="brand-mark" aria-hidden="true">SK</span>
+      <span class="brand-text">Showkath<span class="brand-dot">.</span>K</span>
+    </a>
+    <button class="menu-btn" id="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Open menu">
+      <span class="menu-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+    <ul class="nav-links" id="links">
+      <li><a href="#about"><span class="nav-num">01</span>About</a></li>
+      <li><a href="#education"><span class="nav-num">02</span>Education</a></li>
+      <li><a href="#skills"><span class="nav-num">03</span>Skills</a></li>
+      <li><a href="#experience"><span class="nav-num">04</span>Experience</a></li>
+      <li><a href="#certifications"><span class="nav-num">05</span>Certifications</a></li>
+      <li><a href="#contact"><span class="nav-num">06</span>Contact</a></li>
+      <li class="nav-cta"><a class="btn btn-primary btn-sm" href="#contact">Let's talk <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section id="home" class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="pill reveal" style="--delay:.12s"><span class="pulse-dot" aria-hidden="true"></span>Open to entry-level IT roles</p>
+      <h1 id="hero-title" class="reveal" style="--delay:.2s">Showkath <span class="grad-text">K</span></h1>
+      <p class="role reveal" style="--delay:.28s">
+        <span class="role-rotator" aria-hidden="true"><span id="role-text">MCA student seeking an entry-level IT role</span></span>
+        <span class="sr-only">MCA student seeking an entry-level IT role</span>
+      </p>
+      <p class="lede reveal" style="--delay:.36s">I work with Python, HTML, CSS and MySQL, and I bring workplace experience, patience and a real willingness to learn.</p>
+      <div class="hero-actions reveal" style="--delay:.44s">
+        <a class="btn btn-primary" href="#experience">View my work <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+        <a class="btn btn-ghost" href="#contact">Contact me <i class="fa-regular fa-paper-plane" aria-hidden="true"></i></a>
+      </div>
+      <div class="hero-social reveal" style="--delay:.52s">
+        <a href="https://github.com/showkath002" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+        <a href="https://www.linkedin.com/in/k-showkath-698212267" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal" style="--delay:.32s">
+      <div class="profile-stage" data-tilt data-tilt-max="10">
+        <div class="profile-halo" aria-hidden="true"></div>
+        <div class="ring ring-a" aria-hidden="true"></div>
+        <div class="ring ring-b" aria-hidden="true"></div>
+
+        <article class="profile-card">
+          <div class="profile-top">
+            <span class="profile-id">Portfolio · 2026</span>
+            <span class="profile-avail"><span class="pulse-dot" aria-hidden="true"></span>Open to work</span>
+          </div>
+          <div class="profile-photo">
+            <img src="profile.jpg" alt="Showkath K" width="480" height="621" fetchpriority="high">
+            <span class="photo-shine" aria-hidden="true"></span>
+          </div>
+          <div class="profile-bottom">
+            <div>
+              <strong>Showkath K</strong>
+              <span>MCA Student · Tamil Nadu</span>
+            </div>
+            <span class="profile-badge" aria-hidden="true"><i class="fa-solid fa-code"></i></span>
+          </div>
+        </article>
+
+        <span class="float-chip chip-python" aria-hidden="true"><i class="fa-brands fa-python"></i> Python</span>
+        <span class="float-chip chip-web" aria-hidden="true"><i class="fa-solid fa-code"></i> HTML · CSS</span>
+        <span class="float-chip chip-db" aria-hidden="true"><i class="fa-solid fa-database"></i> MySQL</span>
+      </div>
+    </div>
+
+    <a class="scroll-cue" href="#about" aria-label="Scroll to the about section">
+      <span class="mouse" aria-hidden="true"></span><span>Scroll to explore</span>
+    </a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section" aria-labelledby="about-title">
+    <div class="section-head reveal">
+      <p class="section-tag"><span class="num">01</span>About me</p>
+      <h2 id="about-title">A curious mind with a <span class="grad-text">builder's mindset</span></h2>
+    </div>
+    <div class="about-grid">
+      <article class="glass tilt glare about-card reveal">
+        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+        <p class="about-lead">I am a hardworking, detail-oriented fresher pursuing a Master of Computer Applications.</p>
+        <p>I am responsible and organised, manage time well, and want to gain professional experience while contributing to an organisation's success.</p>
+        <div class="language-list">
+          <span class="chip-label">Languages</span>
+          <span class="chip">Tamil <em>Fluent</em></span>
+          <span class="chip">English <em>Good</em></span>
+          <span class="chip">Urdu <em>Good</em></span>
+        </div>
+      </article>
+      <div class="stat-grid">
+        <article class="glass tilt glare stat-card reveal" data-tilt data-tilt-max="4" style="--delay:.06s">
+          <i class="fa-solid fa-graduation-cap stat-icon" aria-hidden="true"></i>
+          <div><strong class="stat-value">2027</strong><span>Expected MCA graduation</span></div>
+        </article>
+        <article class="glass tilt glare stat-card reveal" data-tilt data-tilt-max="4" style="--delay:.12s">
+          <i class="fa-solid fa-certificate stat-icon" aria-hidden="true"></i>
+          <div><strong class="stat-value">04</strong><span>Certifications &amp; workshops</span></div>
+        </article>
+        <article class="glass tilt glare stat-card reveal" data-tilt data-tilt-max="4" style="--delay:.18s">
+          <i class="fa-solid fa-layer-group stat-icon" aria-hidden="true"></i>
+          <div><strong class="stat-value">04</strong><span>Core technical skills</span></div>
+        </article>
+        <article class="glass tilt glare stat-card reveal" data-tilt data-tilt-max="4" style="--delay:.24s">
+          <i class="fa-solid fa-language stat-icon" aria-hidden="true"></i>
+          <div><strong class="stat-value">03</strong><span>Languages spoken</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="section" aria-labelledby="education-title">
+    <div class="section-head reveal">
+      <p class="section-tag"><span class="num">02</span>Education</p>
+      <h2 id="education-title">My academic <span class="grad-text">journey</span></h2>
+      <p class="lead">A steady progression from school to computer science, and on to a Master of Computer Applications.</p>
+    </div>
+    <ol class="timeline">
+      <li class="timeline-item reveal">
+        <span class="timeline-dot" aria-hidden="true"></span>
+        <article class="glass tilt glare timeline-card" data-tilt data-tilt-max="3">
+          <span class="timeline-index" aria-hidden="true">01</span>
+          <div class="timeline-meta"><span class="year-chip"><i class="fa-regular fa-calendar" aria-hidden="true"></i>2025 – 2027</span><span class="status-chip">Pursuing</span></div>
+          <h3>Master of Computer Application (MCA)</h3>
+          <p class="place"><i class="fa-solid fa-building-columns" aria-hidden="true"></i>Bharath Institute of Higher Education and Research</p>
+        </article>
+      </li>
+      <li class="timeline-item reveal" style="--delay:.08s">
+        <span class="timeline-dot" aria-hidden="true"></span>
+        <article class="glass tilt glare timeline-card" data-tilt data-tilt-max="3">
+          <span class="timeline-index" aria-hidden="true">02</span>
+          <div class="timeline-meta"><span class="year-chip"><i class="fa-regular fa-calendar" aria-hidden="true"></i>2021 – 2024</span></div>
+          <h3>B.Sc. Computer Science</h3>
+          <p class="place"><i class="fa-solid fa-building-columns" aria-hidden="true"></i>Aksheyaa College of Arts and Science, Chengalpet</p>
+        </article>
+      </li>
+      <li class="timeline-item reveal" style="--delay:.16s">
+        <span class="timeline-dot" aria-hidden="true"></span>
+        <article class="glass tilt glare timeline-card" data-tilt data-tilt-max="3">
+          <span class="timeline-index" aria-hidden="true">03</span>
+          <div class="timeline-meta"><span class="year-chip"><i class="fa-regular fa-calendar" aria-hidden="true"></i>2020 – 2021</span></div>
+          <h3>Higher Secondary Certificate</h3>
+          <p class="place"><i class="fa-solid fa-building-columns" aria-hidden="true"></i>Adhiparasakthi Matriculation Higher Secondary School, Melmaruvathur</p>
+        </article>
+      </li>
+    </ol>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section" aria-labelledby="skills-title">
+    <div class="section-head reveal">
+      <p class="section-tag"><span class="num">03</span>Technical skills</p>
+      <h2 id="skills-title">Tools I use to <span class="grad-text">build &amp; solve</span></h2>
+      <p class="lead">A closer look at the tools and strengths I'm building with.</p>
+    </div>
+    <div class="skills-grid">
+      <article class="glass tilt glare skill-card reveal" data-tilt data-tilt-max="5">
+        <div class="cube-wrap" aria-hidden="true">
+          <div class="cube cube-indigo">
+            <span class="cube-face f-front"><i class="fa-solid fa-code"></i></span>
+            <span class="cube-face f-back"><i class="fa-solid fa-code"></i></span>
+            <span class="cube-face f-right"><i class="fa-solid fa-code"></i></span>
+            <span class="cube-face f-left"><i class="fa-solid fa-code"></i></span>
+            <span class="cube-face f-top"><i class="fa-solid fa-code"></i></span>
+            <span class="cube-face f-bottom"><i class="fa-solid fa-code"></i></span>
+          </div>
+        </div>
+        <h3>Frontend</h3>
+        <p>Building the structure and style of clean, responsive web pages.</p>
+        <ul class="tags"><li>HTML</li><li>CSS</li></ul>
+      </article>
+
+      <article class="glass tilt glare skill-card reveal" data-tilt data-tilt-max="5" style="--delay:.07s">
+        <div class="cube-wrap" aria-hidden="true">
+          <div class="cube cube-teal">
+            <span class="cube-face f-front"><i class="fa-solid fa-terminal"></i></span>
+            <span class="cube-face f-back"><i class="fa-solid fa-terminal"></i></span>
+            <span class="cube-face f-right"><i class="fa-solid fa-terminal"></i></span>
+            <span class="cube-face f-left"><i class="fa-solid fa-terminal"></i></span>
+            <span class="cube-face f-top"><i class="fa-solid fa-terminal"></i></span>
+            <span class="cube-face f-bottom"><i class="fa-solid fa-terminal"></i></span>
+          </div>
+        </div>
+        <h3>Programming</h3>
+        <p>Writing scripts and solving problems with Python.</p>
+        <ul class="tags"><li>Python</li></ul>
+      </article>
+
+      <article class="glass tilt glare skill-card reveal" data-tilt data-tilt-max="5" style="--delay:.14s">
+        <div class="cube-wrap" aria-hidden="true">
+          <div class="cube cube-violet">
+            <span class="cube-face f-front"><i class="fa-solid fa-database"></i></span>
+            <span class="cube-face f-back"><i class="fa-solid fa-database"></i></span>
+            <span class="cube-face f-right"><i class="fa-solid fa-database"></i></span>
+            <span class="cube-face f-left"><i class="fa-solid fa-database"></i></span>
+            <span class="cube-face f-top"><i class="fa-solid fa-database"></i></span>
+            <span class="cube-face f-bottom"><i class="fa-solid fa-database"></i></span>
+          </div>
+        </div>
+        <h3>Database</h3>
+        <p>Organising and querying data with MySQL.</p>
+        <ul class="tags"><li>MySQL</li></ul>
+      </article>
+
+      <article class="glass tilt glare skill-card reveal" data-tilt data-tilt-max="5" style="--delay:.21s">
+        <div class="cube-wrap" aria-hidden="true">
+          <div class="cube cube-pink">
+            <span class="cube-face f-front"><i class="fa-solid fa-comments"></i></span>
+            <span class="cube-face f-back"><i class="fa-solid fa-comments"></i></span>
+            <span class="cube-face f-right"><i class="fa-solid fa-comments"></i></span>
+            <span class="cube-face f-left"><i class="fa-solid fa-comments"></i></span>
+            <span class="cube-face f-top"><i class="fa-solid fa-comments"></i></span>
+            <span class="cube-face f-bottom"><i class="fa-solid fa-comments"></i></span>
+          </div>
+        </div>
+        <h3>Professional</h3>
+        <p>Communicating clearly and working well with a team.</p>
+        <ul class="tags"><li>Communication</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="section" aria-labelledby="experience-title">
+    <div class="section-head reveal">
+      <p class="section-tag"><span class="num">04</span>Experience</p>
+      <h2 id="experience-title">Real-world <span class="grad-text">workplace experience</span></h2>
+    </div>
+    <div class="experience-grid">
+      <article class="glass tilt glare exp-card reveal" data-tilt data-tilt-max="3">
+        <div class="exp-top">
+          <div class="exp-icon" aria-hidden="true"><i class="fa-solid fa-industry"></i></div>
+          <div>
+            <span class="year-chip"><i class="fa-regular fa-calendar" aria-hidden="true"></i>Aug 2025 – Jun 2026</span>
+            <h3>Trainee / Associate</h3>
+            <p class="place"><i class="fa-solid fa-briefcase" aria-hidden="true"></i>Brakes India Pvt Ltd</p>
+          </div>
+        </div>
+        <p>Worked as an assembly operator.</p>
+        <div class="exp-foot">
+          <div><strong>11 months</strong><span>Aug 2025 – Jun 2026</span></div>
+          <div><strong>Assembly operator</strong><span>Hands-on workplace experience</span></div>
+        </div>
+      </article>
+
+      <aside class="glass exp-side reveal" style="--delay:.1s" aria-label="What I bring to a team">
+        <p class="section-tag"><span class="num">+</span>What I bring</p>
+        <ul class="trait-list">
+          <li>
+            <span class="trait-icon" aria-hidden="true"><i class="fa-solid fa-briefcase"></i></span>
+            <div><strong>Workplace experience</strong><span>Experience from a real production environment.</span></div>
+          </li>
+          <li>
+            <span class="trait-icon" aria-hidden="true"><i class="fa-solid fa-hourglass-half"></i></span>
+            <div><strong>Patience</strong><span>A calm, steady approach to work.</span></div>
+          </li>
+          <li>
+            <span class="trait-icon" aria-hidden="true"><i class="fa-solid fa-seedling"></i></span>
+            <div><strong>Willingness to learn</strong><span>Always ready to pick up new skills.</span></div>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications" class="section" aria-labelledby="certifications-title">
+    <div class="section-head reveal">
+      <p class="section-tag"><span class="num">05</span>Certifications &amp; workshops</p>
+      <h2 id="certifications-title">Always <span class="grad-text">learning</span></h2>
+      <p class="lead">Courses and workshops that keep my skills moving forward.</p>
+    </div>
+    <div class="cert-grid">
+      <article class="glass tilt glare cert-card reveal" data-tilt data-tilt-max="4">
+        <div class="cert-top">
+          <span class="cert-icon" aria-hidden="true"><i class="fa-solid fa-cloud-arrow-up"></i></span>
+          <span class="year-chip">14 March 2026</span>
+        </div>
+        <span class="cert-type">One-day workshop</span>
+        <h3>Build and Deploy Websites Using AWS</h3>
+        <p class="place"><i class="fa-solid fa-award" aria-hidden="true"></i>NTECH</p>
+      </article>
+
+      <article class="glass tilt glare cert-card reveal" data-tilt data-tilt-max="4" style="--delay:.07s">
+        <div class="cert-top">
+          <span class="cert-icon" aria-hidden="true"><i class="fa-solid fa-robot"></i></span>
+          <span class="year-chip">February 2024</span>
+        </div>
+        <span class="cert-type">Course</span>
+        <h3>Introduction to Artificial Intelligence</h3>
+        <p class="place"><i class="fa-solid fa-award" aria-hidden="true"></i>Infosys Springboard</p>
+      </article>
+
+      <article class="glass tilt glare cert-card reveal" data-tilt data-tilt-max="4" style="--delay:.14s">
+        <div class="cert-top">
+          <span class="cert-icon" aria-hidden="true"><i class="fa-solid fa-cloud"></i></span>
+          <span class="year-chip">June 2023</span>
+        </div>
+        <span class="cert-type">Certificate course</span>
+        <h3>Workshop in Cloud Computing</h3>
+        <p class="place"><i class="fa-solid fa-award" aria-hidden="true"></i>Certificate course</p>
+      </article>
+
+      <article class="glass tilt glare cert-card reveal" data-tilt data-tilt-max="4" style="--delay:.21s">
+        <div class="cert-top">
+          <span class="cert-icon" aria-hidden="true"><i class="fa-solid fa-comments"></i></span>
+          <span class="year-chip">Feb 2023 / May 2024</span>
+        </div>
+        <span class="cert-type">Skill programme</span>
+        <h3>Development of Communication Skills</h3>
+        <p class="place"><i class="fa-solid fa-award" aria-hidden="true"></i>Magic Bus (NGO)</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section" aria-labelledby="contact-title">
+    <div class="section-head reveal">
+      <p class="section-tag"><span class="num">06</span>Contact me</p>
+      <h2 id="contact-title">Let's <span class="grad-text">connect</span></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <p class="contact-lead">Have an entry-level IT opportunity, or simply want to talk tech? I'd love to hear from you.</p>
+        <ul class="contact-list">
+          <li>
+            <a class="glass contact-item" href="mailto:kshowkath007@gmail.com">
+              <span class="contact-icon" aria-hidden="true"><i class="fa-regular fa-envelope"></i></span>
+              <span><small>Email</small><strong>kshowkath007@gmail.com</strong></span>
+            </a>
+          </li>
+          <li>
+            <a class="glass contact-item" href="tel:+918870190806">
+              <span class="contact-icon" aria-hidden="true"><i class="fa-solid fa-phone"></i></span>
+              <span><small>Phone</small><strong>+91 88701 90806</strong></span>
+            </a>
+          </li>
+          <li>
+            <div class="glass contact-item">
+              <span class="contact-icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span>
+              <span><small>Location</small><strong>Chengalpattu District, Tamil Nadu</strong></span>
+            </div>
+          </li>
+        </ul>
+        <div class="contact-social">
+          <a class="btn btn-ghost btn-sm" href="https://github.com/showkath002" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+          <a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/in/k-showkath-698212267" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
+        </div>
+      </div>
+
+      <form id="form" class="glass contact-form reveal" style="--delay:.08s" novalidate>
+        <h3>Send a message</h3>
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" autocomplete="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" placeholder="What would you like to talk about?" required>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me a little about the opportunity..." required></textarea>
+        </div>
+        <p class="form-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i><span>This form opens your email app. Sending directly from the site needs a backend or form service.</span></p>
+        <button class="btn btn-primary" type="submit">Open email draft <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></button>
+        <p id="status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <a class="brand" href="#home" aria-label="Showkath K — back to top">
+      <span class="brand-mark" aria-hidden="true">SK</span>
+      <span class="brand-text">Showkath<span class="brand-dot">.</span>K</span>
+    </a>
+    <p>&copy; <span id="year">2026</span> Showkath K. All rights reserved.</p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<a id="top" class="to-top" href="#home" aria-label="Back to top" hidden><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+<script src="scene.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
